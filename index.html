@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saichand | Portfolio</title>
+
+  <link rel="stylesheet" href="./style.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="#home" class="logo">
+      Digumarthi <span>Saichand</span>
+    </a>
+
+    <i class="bx bx-menu" id="menu-icon"></i>
+
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section class="home" id="home">
+    <div class="home-content">
+      <h1>Hi, It's <span>Saichand</span></h1>
+      <h3>I'm a <span>.NET Developer</span></h3>
+
+      <p>
+        I’m a .NET Developer focused on building reliable, secure, and scalable backend systems. I enjoy designing clean REST APIs,
+        structuring services with maintainable architecture, and improving performance through efficient data access and careful
+        debugging. I work confidently with ASP.NET Core, SQL Server, and modern tooling to ship production-ready features.
+      </p>
+
+      <!-- Professional Icons -->
+      <div class="social-icons">
+        <!-- Replace with your real LinkedIn -->
+       <a href="https://linkedin.com/in/digumarthi-saichandd" target="_blank" aria-label="LinkedIn">
+          <i class="bx bxl-linkedin-square"></i>
+        </a>
+
+        <a href="mailto:saichand.digumarthi4@gmail.com" aria-label="Email">
+          <i class="bx bx-envelope"></i>
+        </a>
+
+        <a href="tel:+14752092426" aria-label="Phone">
+          <i class="bx bx-phone"></i>
+        </a>
+
+        <!-- Put your resume PDF in the same folder -->
+        <a href="./Sai chand_Digumarthi .Net.pdf" target="_blank" aria-label="Resume PDF">
+          <i class="bx bxs-file-pdf"></i>
+        </a>
+      </div>
+
+      <div class="btn-group">
+        <a href="./Sai chand_Digumarthi .Net.pdf" class="btn" download>Download Resume</a>
+        <a href="#contact" class="btn">Contact</a>
+      </div>
+    </div>
+
+    <!-- Profile Image with Pixel Ring -->
+    <div class="home-img pixel-ring">
+      <img src="./Dp.jpeg" alt="Saichand profile photo">
+      <span class="ring"></span>
+      <span class="ring ring2"></span>
+      <span class="ring ring3"></span>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="about-content reveal">
+      <h2>About <span>Me</span></h2>
+      <p>
+        I help teams modernize applications and deliver backend features that are easy to scale and support. My work typically includes
+        API development, service integrations, database design/optimization, and improving code quality through standards and reviews.
+        I value clear communication, on-time delivery, and writing code that other developers can understand quickly.
+        <br><br>
+        Outside of development, I continuously learn new tools and best practices to stay up to date with modern .NET and cloud-native patterns.
+      </p>
+      <a href="#contact" class="btn">Let’s Talk</a>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills" id="skills">
+    <h2 class="heading reveal"><i class="bx bxs-badge-check skills-logo" aria-hidden="true"></i>Skills</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-top">
+          <i class="bx bxl-microsoft"></i>
+          <h3>.NET & APIs</h3>
+        </div>
+        <ul>
+          <li>C#, ASP.NET Core, Web API</li>
+          <li>Microservices, REST, gRPC</li>
+          <li>EF Core, LINQ, DI</li>
+        </ul>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-top">
+          <i class="bx bxs-data"></i>
+          <h3>Databases</h3>
+        </div>
+        <ul>
+          <li>SQL Server, Stored Procedures</li>
+          <li>Indexing, Query Optimization</li>
+          <li>Data modeling</li>
+        </ul>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-top">
+          <i class="bx bxs-cloud"></i>
+          <h3>Cloud & DevOps</h3>
+        </div>
+        <ul>
+          <li>Azure (AKS, Functions, App Services)</li>
+          <li>CI/CD, Git, Azure DevOps</li>
+          <li>Docker, Kubernetes</li>
+        </ul>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-top">
+          <i class="bx bx-code-alt"></i>
+          <h3>Frontend & Tools</h3>
+        </div>
+        <ul>
+          <li>Angular, HTML, CSS, JavaScript</li>
+          <li>Postman, Swagger</li>
+          <li>Visual Studio</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="skills-cta reveal">
+      <a href="./Saichand_Resume.pdf" class="btn" download>Download Resume</a>
+      <a href="#contact" class="btn">Message Me</a>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="skills" id="experience">
+    <h2 class="heading reveal"><i class="bx bxs-briefcase skills-logo" aria-hidden="true"></i>Experience</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-top">
+          <i class="bx bxs-building"></i>
+          <h3>Ally Financial — .NET Developer</h3>
+        </div>
+        <ul>
+          <li><span>Nov 2023 – Present</span> | New York, NY</li>
+          <li>Delivered backend features and APIs using ASP.NET Core and SQL Server with a focus on reliability and security.</li>
+          <li>Worked on service integrations and internal workflows to improve stability and reduce manual effort.</li>
+          <li>Supported deployments and production issues through debugging, monitoring, and coordinated releases.</li>
+          <li>Collaborated with QA and stakeholders to clarify requirements and deliver enhancements on schedule.</li>
+        </ul>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-top">
+          <i class="bx bxs-building-house"></i>
+          <h3>Optum — .NET Developer</h3>
+        </div>
+        <ul>
+          <li><span>Jan 2020 – Nov 2022</span> | Hyderabad, India</li>
+          <li>Built and maintained healthcare modules with ASP.NET Core and SQL Server, improving usability and performance.</li>
+          <li>Developed APIs for internal systems and improved data flow across services with consistent validation.</li>
+          <li>Created dashboards and reports to support operations and reduce time spent on manual reporting.</li>
+          <li>Optimized queries and improved database performance for frequently used screens and reports.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+  <h2 class="heading reveal">Contact <span>Me</span></h2>
+
+  <form action="https://api.web3forms.com/submit" method="POST">
+    <!-- Web3Forms Access Key -->
+    <input
+      type="hidden"
+      name="access_key"
+      value="62b79f86-0d10-4941-ad9e-ea25fea68d1f"
+    >
+
+    <div class="input-group">
+      <div class="input-box">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+      </div>
+
+      <div class="input-box">
+        <input type="text" name="phone" placeholder="Phone Number">
+        <input type="text" name="subject" placeholder="Subject" required>
+      </div>
+    </div>
+
+    <div class="input-group-2">
+      <textarea
+        name="message"
+        cols="30"
+        rows="10"
+        placeholder="Your Message"
+        required
+      ></textarea>
+      <input type="submit" value="Send Message" class="btn">
+    </div>
+  </form>
+</section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="social-icons">
+      <a href="https://linkedin.com/in/digumarthi-saichandd" target="_blank" aria-label="LinkedIn"><i class="bx bxl-linkedin-square"></i></a>
+      <a href="mailto:saichand.digumarthi4@gmail.com" aria-label="Email"><i class="bx bx-envelope"></i></a>
+      <a href="./Sai chand_Digumarthi .Net.pdf" target="_blank" aria-label="Resume"><i class="bx bxs-file-pdf"></i></a>
+    </div>
+
+    <ul class="list">
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <p class="copyright">© Saichand Digumarthi | All Rights Reserved</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
